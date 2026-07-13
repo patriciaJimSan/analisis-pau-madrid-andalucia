@@ -19,7 +19,7 @@ El objetivo principal es analizar la evolución de las notas medias por asignatu
 * `portfolio_pau_2025_2026.xlsx`: Dataset original con los datos históricos oficiales de las notas medias de ambas comunidades.
 
 * ##  Explicación en Vídeo
-Si prefieres ver las conclusiones de este análisis explicadas de forma visual y directa, tienes el desglose de los datos aquí:
+Para ver un resumen visual de las conclusiones y cómo defiendo los resultados a cámara:
 
 * [Analiza datos conmigo | Comparativa PAU: Madrid vs. Andalucía](AQUÍ_PEGAS_EL_ENLACE_DIRECTO_A_TU_SEGUNDO_VIDEO)
 
