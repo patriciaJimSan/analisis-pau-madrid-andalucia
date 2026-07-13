@@ -21,5 +21,5 @@ El objetivo principal es analizar la evolución de las notas medias por asignatu
 * ##  Explicación en Vídeo
 Para ver un resumen visual de las conclusiones y cómo defiendo los resultados a cámara:
 
-* [Analiza datos conmigo | Comparativa PAU: Madrid vs. Andalucía](AQUÍ_PEGAS_EL_ENLACE_DIRECTO_A_TU_SEGUNDO_VIDEO)
+* [Analiza datos conmigo | Comparativa PAU: Madrid vs. Andalucía]()
 
