@@ -18,7 +18,8 @@ El objetivo principal es analizar la evolución de las notas medias por asignatu
 * `02_comparativa_historica_madrid_andalucia..ipynb`: Cuaderno de Jupyter con el flujo completo de trabajo, código documentado y conclusiones analíticas.
 * `portfolio_pau_2025_2026.xlsx`: Dataset original con los datos históricos oficiales de las notas medias de ambas comunidades.
 
-## Material de Divulgación Asociado
-Como parte de la transferencia de resultados y la divulgación de este análisis para audiencias no técnicas, se ha desarrollado un recurso audiovisual complementario que resume las conclusiones de este bloque:
+* ##  Explicación en Vídeo
+Si prefieres ver las conclusiones de este análisis explicadas de forma visual y directa, tienes el desglose de los datos aquí:
 
-* [Caso de Estudio - Vídeo Explicativo: El mito del sur y la trampa de las Mates]()
+* [Analiza datos conmigo | Comparativa PAU: Madrid vs. Andalucía](AQUÍ_PEGAS_EL_ENLACE_DIRECTO_A_TU_SEGUNDO_VIDEO)
+
