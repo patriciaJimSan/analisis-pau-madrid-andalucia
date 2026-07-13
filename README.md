@@ -15,7 +15,7 @@ El objetivo principal es analizar la evolución de las notas medias por asignatu
 * **Matplotlib & Seaborn:** Para la creación de la identidad visual de los gráficos (líneas evolutivas y diagramas de barras agrupadas).
 
 ## Estructura del Repositorio
-* `02_comparativa_historica_madrid_andalucia..ipynb`: Cuaderno de Jupyter con el flujo completo de trabajo, código documentado y conclusiones analíticas.
+* `02_comparativa_historica_madrid_andalucia.ipynb`: Cuaderno de Jupyter con el flujo completo de trabajo, código documentado y conclusiones analíticas.
 * `portfolio_pau_2025_2026.xlsx`: Dataset original con los datos históricos oficiales de las notas medias de ambas comunidades.
 
 * ##  Explicación en Vídeo
